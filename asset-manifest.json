@@ -1,14 +1,15 @@
 {
   "files": {
-    "main.css": "/2026_movie/static/css/main.4003ddd0.css",
-    "main.js": "/2026_movie/static/js/main.b00d8737.js",
+    "main.css": "/2026_movie/static/css/main.eab951d3.css",
+    "main.js": "/2026_movie/static/js/main.29658306.js",
+    "static/media/loader.jpg": "/2026_movie/static/media/loader.b749298e197933dce209.jpg",
     "static/media/logo-YTS.svg": "/2026_movie/static/media/logo-YTS.b82b42526434ea6ab98dbd7ff1682226.svg",
     "index.html": "/2026_movie/index.html",
-    "main.4003ddd0.css.map": "/2026_movie/static/css/main.4003ddd0.css.map",
-    "main.b00d8737.js.map": "/2026_movie/static/js/main.b00d8737.js.map"
+    "main.eab951d3.css.map": "/2026_movie/static/css/main.eab951d3.css.map",
+    "main.29658306.js.map": "/2026_movie/static/js/main.29658306.js.map"
   },
   "entrypoints": [
-    "static/css/main.4003ddd0.css",
-    "static/js/main.b00d8737.js"
+    "static/css/main.eab951d3.css",
+    "static/js/main.29658306.js"
   ]
 }
